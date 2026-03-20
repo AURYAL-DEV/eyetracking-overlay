@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+
+# Generated outputs
+output/
+*.pt
+*_Gaze.csv
+*_Crop.mp4
+*_Overlay*.mp4
+*_Step1_Fixation_Labels.csv
+
+# OS
+.DS_Store
+
+# Unrelated files (kept locally)
+robot_folding_laundry*
+test-ytvideo-lea.xdf
+object_labeling.py
+fixation_labels.csv
+gaze_with_objects.csv
+eyetracking.ipynb
+main.py
